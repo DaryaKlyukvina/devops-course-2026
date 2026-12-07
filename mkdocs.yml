@@ -1,0 +1,9 @@
+site_name: Практическая работа № 9
+nav:
+  - Главная: index.md
+  - Конвейер: pipeline.md
+validation:
+  links:
+    not_found: warn
+
+site_dir: _site_pr9
